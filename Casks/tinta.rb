@@ -1,6 +1,6 @@
 cask "tinta" do
-  version "0.5.0"
-  sha256 "81c57c820f3497a33f72c7393cb0361df027d784f25d23e722585046fab66684"
+  version "0.5.1"
+  sha256 "090e23c6965104ccb6fba6800048b6d3f64acf6b6d48d10b0d3c9b2fc5cbe68c"
 
   url "https://github.com/h4ck4life/tinta/releases/download/v#{version}/tinta-macos-universal.zip",
       verified: "github.com/h4ck4life/tinta/"
